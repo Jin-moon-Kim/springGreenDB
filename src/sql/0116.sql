@@ -1,1 +1,4 @@
-show tables; -- T T
+show databases; -- T T
+use springgreen;
+show tables;
+select * from test;
