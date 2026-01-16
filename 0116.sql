@@ -1,0 +1,1 @@
+show tables; -- T T
